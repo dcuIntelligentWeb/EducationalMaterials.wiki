@@ -1,0 +1,1 @@
+[진법(number system)](https://2.bp.blogspot.com/-gaQ-p3AU3S4/WLwgXGTUVnI/AAAAAAAAAvI/d8WBe4fCoT0J23WFPC-XuDMOSpQ1-33PwCLcB/s1600/016_numbers.png)
