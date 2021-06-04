@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee; http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd" id="WebApp_ID" version="3.1">
+  <display-name>Chap16_Security</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+  </welcome-file-list>
+  
+  <security-role>					<!--  <security-role> : 웹애플리케이션에 사용하는 역할을 나열하는 요소 -->
+  	<role-name>role1</role-name>	<!-- role1 : tomcat-users.xml에 역할 이름으로 반드시 등록되어 있어야함. -->	
+  </security-role>
+  
+  <security-constraint>
+  	<web-resource-collection>
+  		<web-resource-name>Chap16_Security</web-resource-name>
+  		<url-pattern>/security01.jsp</url-pattern>
+  		<http-method>GET</http-method>
+  	</web-resource-collection>
+  	
+  	<auth-constraint>
+	  	<description></description>
+	  	<role-name>role1</role-name>  	
+  	</auth-constraint>
+  </security-constraint>
+  
+  <login-config>
+  	<auth-method>BASIC</auth-method>		<!-- 기본 인증으로 설정함 -->
+  </login-config>
+  
+</web-app>
+
+
+
+
+
+
+
+
+
+
+
+
+
